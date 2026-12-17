@@ -17,7 +17,7 @@ const hero = () => `
   <section class="hero">
     <div class="hero__text">
       <p class="eyebrow"><span class="eyebrow__line"></span>星光国际幼儿园 · 大一班 · 寒假册</p>
-      <h1 class="hero__title">你好，寒假！<br /><span class="hero__name">我是于佳宜。</span></h1>
+      <h1 class="hero__title">冻一串冰花，<br /><span class="hero__name">煮一壶雪茶。</span></h1>
       <p class="hero__subtitle">放假的第一个早上，闹钟没响，我先醒了。书桌上贴着散学前写好的计划单，六个空格等着我。这个寒假，我冻了一串挂在树上的冰花，用第一场雪煮了一壶茶，在立春咬了一口辣萝卜，在小年被糖瓜粘住了牙，也把一盏兔子灯送给了一个走丢的小弟弟。寒假不长，可是装得下整个年。</p>
       <div class="hero__actions">
         <a class="button button--primary" href="#/stories/1">${icon('book')} 从一只空罐子读起</a>
