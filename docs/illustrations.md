@@ -1,12 +1,12 @@
 # K3-WV 故事插图清单
 
-10 篇寒假故事的插图尚未生成：各篇的 `cover.src` 目前为空字符串，页面统一显示 `images/placeholder.svg`。下面的画面说明、中文描述与英文提示词已经写好，可直接用于生成。
+10 篇寒假故事的插图已全部生成并接入：各篇 `cover.src` 指向 `images/stories/NN.webp`，原始 PNG 放在 `raw-images/generated/story-NN.png`。下面的画面说明、中文描述与英文提示词保留作为记录与重绘参考。
 
 补图流程：
 
 1. 按清单生成 PNG，放进 `raw-images/generated/`，命名为 `story-NN.png`。
 2. 运行 `npm run images`，会输出 `public/images/stories/NN.webp`。
-3. 把 `src/data/stories/NN.js` 里的 `cover.src` 从 `''` 改为 `'images/stories/NN.webp'`。
+3. 确认 `src/data/stories/NN.js` 里的 `cover.src` 为 `'images/stories/NN.webp'`。
 4. 运行 `npm run validate` 与 `npm run build`，检查封面、卡片与分享图。
 
 统一风格：温暖的原创儿童绘本插画，柔和的冬日与春节光线，低饱和的雾蓝 / 暖白 / 中国红 / 姜黄 / 暖棕，人物形象与人物设定图一致（佳宜：齐肩黑发、黄色星星发卡，冬天穿红色小棉袄），画面中不出现任何文字、字母或水印。
